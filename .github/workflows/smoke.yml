@@ -68,7 +68,7 @@ jobs:
 
       - name: Prepare sbuild
         run: |
-          docker-sbuild --pull .built "$dist.tar" --help > /dev/null
+          docker-sbuild --pull .built "$dist.tar" --help
 
       - name: GitHub Actions + dpkg-buildpackage slowness workaround...
         run: |
