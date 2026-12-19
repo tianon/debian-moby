@@ -37,7 +37,8 @@ jobs:
         uses: tianon/actions/checkout/composite@8048a308e2e4795007677a155ff7ba27811199ad # HEAD
         with:
           repository: tianon/debian-bin
-          ref: de5b30401e07a6bfd537ae64b2a2007b7af70d00
+          # https://github.com/tianon/debian-bin/commits/HEAD
+          ref: 66cef2372a2723580ed0f87beccb08f1ccba1089 # HEAD
           path: .debian-bin
 
       - name: Prepare PATH
